@@ -43,7 +43,7 @@ The current remaining-record CSV snapshots have a duplicated `working_entry_type
 
 ## Companion GIS repository
 
-The GIS repository owns ArcGIS project files, geometry, symbology and ArcPy-specific adapters. The OCR repository owns extraction, review, reconciliation and exchange-table preparation. Add reciprocal README links once the verified GitHub repository URLs are available.
+The GIS repository owns ArcGIS project files, geometry, symbology and ArcPy-specific adapters. The OCR repository owns extraction, review, reconciliation and exchange-table preparation. Companion project: [Union Cemetery Spatial Mapping](https://github.com/skeithbaldwiniii-sketch/Union-Cemetery-Spatial-Mapping).
 
 The existing `plat_a_create_join_table.py` ArcPy adapter is intended for the GIS side and requires updating its local path and historical row-count assumptions before reuse.
 
