@@ -1,0 +1,49 @@
+# Recreated local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Restored source data and immutable research runs live outside the code import
+/data/
+/records/
+/results/
+/runs/
+/*.zip
+/*.csv
+/*.json
+
+# Review payloads require a separate data-sharing/restoration decision
+reviews/**/*.json
+reviews/**/*.csv
+reviews/**/payload/
+**/scans/
+**/evidence/
+**/backups/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.tif
+*.tiff
+*.pdf
+*.xlsx
+*.sqlite
+*.sqlite3
+*.db
+
+# Credentials and temporary operating-system files
+.env
+.env.*
+!.env.example
+*.key
+*.pfx
+*.p12
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Intentionally do not ignore review Python scripts or all of reviews/

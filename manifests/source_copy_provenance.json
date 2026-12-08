@@ -1,0 +1,422 @@
+{
+  "schema": "cemetery-audited-source-copy-1.0",
+  "audit_zip_sha256": "c53a9f8e9c37ed67cfb539c6c671c38b537249b055c87863cb94df9abf666864",
+  "sources": [
+    {
+      "original_path": "cemetery.py",
+      "repository_path": "cemetery.py",
+      "sha256": "4b553ea81453bcd2c867a3c12b2c05953955c1827e7607dae315208d54c7e5b2",
+      "role": "TRACK_LEGACY_SOURCE"
+    },
+    {
+      "original_path": "cemetery_apply_appendix_review.py",
+      "repository_path": "cemetery_apply_appendix_review.py",
+      "sha256": "7b2dc1ebc512a4a1dbaaa43277a38f36f6fe1fb2f9e3078f0a86d18801fe2f1e",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_apply_field_corrections.py",
+      "repository_path": "cemetery_apply_field_corrections.py",
+      "sha256": "f2f57a1cae6bad9d9ae1d8fb6c52f68c292144dd4374f7f12c9bfbdb1c6aab2c",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_apply_ocr_finish_review.py",
+      "repository_path": "cemetery_apply_ocr_finish_review.py",
+      "sha256": "c661004dd11d7c6d357c9ab6b4678fdb391a38e62e08383a069dc9341c0a952e",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_apply_remaining_map_crosswalk.py",
+      "repository_path": "cemetery_apply_remaining_map_crosswalk.py",
+      "sha256": "7e9d4ac8c8e9e8dc261aeb6dcdc34dc51df68be7dc350301048483c2a21f8cb7",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_audit_project_for_github.py",
+      "repository_path": "cemetery_audit_project_for_github.py",
+      "sha256": "d3b3fe71c14c4d412bbd472caeaedbc8bd8fd62f665dc88467f5d4308d511a1f",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_audit_registry.py",
+      "repository_path": "cemetery_audit_registry.py",
+      "sha256": "e0e713f85912f8cd6cdb595f816d9672249b596c3ac18af727114ef78790e0f9",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_audit_unmatched.py",
+      "repository_path": "cemetery_audit_unmatched.py",
+      "sha256": "1b10273e0d75314655d9687053095f8bec90611c9c993be04b84b92cbeac1150",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_consolidate.py",
+      "repository_path": "cemetery_consolidate.py",
+      "sha256": "bb2837c2c4a9d4d245b00ce38479c51edd3f36f36e6392e552b4ea99914ca8ee",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_consolidate_remaining.py",
+      "repository_path": "cemetery_consolidate_remaining.py",
+      "sha256": "e76c672c2a25c1e289a33c6e13aa4be64812aee9995328fc38359f686cc715eb",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_correct_lot_group.py",
+      "repository_path": "cemetery_correct_lot_group.py",
+      "sha256": "9dae83f6e529fa9cc1f1b3db123038718ae121b2479bc1ad1f9d4222410b1e49",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_finalize_remaining_map_exceptions.py",
+      "repository_path": "cemetery_finalize_remaining_map_exceptions.py",
+      "sha256": "9200f322f72673d6115e6299a8f63f8a35ff59e8e0aeece2fdf57c7cb31743c0",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_fix_half_lots.py",
+      "repository_path": "cemetery_fix_half_lots.py",
+      "sha256": "502fe27b093e24399134937e7767ac1d919156859e29e4d149baa2a0338e704c",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_inspect.py",
+      "repository_path": "cemetery_inspect.py",
+      "sha256": "87f0cf9c83deedac862e352a63f74fe95ef3ff0a01080512c0a32483dd517c5b",
+      "role": "TRACK_LEGACY_SOURCE"
+    },
+    {
+      "original_path": "cemetery_inspect_autofit.py",
+      "repository_path": "cemetery_inspect_autofit.py",
+      "sha256": "08ccbb4e2e706ce171a468d28a0c04e600ff8464d7636b4943bb532c95f86445",
+      "role": "TRACK_LEGACY_SOURCE"
+    },
+    {
+      "original_path": "cemetery_inspect_dates.py",
+      "repository_path": "cemetery_inspect_dates.py",
+      "sha256": "a2c957848dd9927076e041d24d4a02485f7e4c2adf228e184a53971fe4539e94",
+      "role": "TRACK_LEGACY_SOURCE"
+    },
+    {
+      "original_path": "cemetery_inspect_fit.py",
+      "repository_path": "cemetery_inspect_fit.py",
+      "sha256": "fab295a76835340f19776ccf68fe52c310906fb189876fe9f31b96f64158027e",
+      "role": "TRACK_LEGACY_SOURCE"
+    },
+    {
+      "original_path": "cemetery_integrate_plat_a_appendix.py",
+      "repository_path": "cemetery_integrate_plat_a_appendix.py",
+      "sha256": "652f7d82d0cc38e9e4e98bf865c556844b72f5fc004f86c0c5f8b67479fe8e8f",
+      "role": "TRACK_LEGACY_SOURCE"
+    },
+    {
+      "original_path": "cemetery_match_headings.py",
+      "repository_path": "cemetery_match_headings.py",
+      "sha256": "7d5bf40ea45d4518b1a8e57bebebe9b9066ec8cfe9e6e9139cc3c615efdfa03b",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_match_names.py",
+      "repository_path": "cemetery_match_names.py",
+      "sha256": "c2893c479a18e404e8252416fb33e4193e70ae59c14b4621d57474e1bbf6d293",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_match_working.py",
+      "repository_path": "cemetery_match_working.py",
+      "sha256": "35dae339e4e580c1f2040ee4f21609ff53448d1371b5525cb779d8d13fe4de7e",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_merge_blank_sites.py",
+      "repository_path": "cemetery_merge_blank_sites.py",
+      "sha256": "0c0166e48f401d689b5cc3d48c85c2e0d7be7230f3ab93f3e892104f10336ef0",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_merge_pilot.py",
+      "repository_path": "cemetery_merge_pilot.py",
+      "sha256": "7d1032bb0cd436e6540fdae277b895a0cef967aa399c051d91c2fc70d50d12a4",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_merge_residual_review.py",
+      "repository_path": "cemetery_merge_residual_review.py",
+      "sha256": "6e3dd88a7da61ed3733aac7fc4d8c30765d4c209fabd87e3ea674d8fc392455d",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_merge_reviewed_links.py",
+      "repository_path": "cemetery_merge_reviewed_links.py",
+      "sha256": "4b31d6f1176f6187e3fe85bb2302e51704cdacd07b4081390025bc8ab926310a",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_ocr_batch.py",
+      "repository_path": "cemetery_ocr_batch.py",
+      "sha256": "23bb01d84ff6a3ac6094bd47948bad8e9653d5dbf955b9de419033663ccd1a04",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_ocr_pilot.py",
+      "repository_path": "cemetery_ocr_pilot.py",
+      "sha256": "7f49e83f7726a44645d2b3322720b12bddfb2b51bd55b1478f9dfc35fada564c",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_ocr_remaining.py",
+      "repository_path": "cemetery_ocr_remaining.py",
+      "sha256": "4bf942322ac49059365f5de85fed0d1d62c66d3d887e813ea271f0319d1844ae",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_parse_pilot.py",
+      "repository_path": "cemetery_parse_pilot.py",
+      "sha256": "db698bf4616fd74568a9969be874b949aa55aeff33462f3ac1576edeccec8ffc",
+      "role": "TRACK_LEGACY_SOURCE"
+    },
+    {
+      "original_path": "cemetery_parse_pilot_v2.py",
+      "repository_path": "cemetery_parse_pilot_v2.py",
+      "sha256": "737bd4ea1c09246dbed28f98d657556af4b8755eb651a512ab8ad5a70153baac",
+      "role": "TRACK_LEGACY_SOURCE"
+    },
+    {
+      "original_path": "cemetery_parse_plat_a.py",
+      "repository_path": "cemetery_parse_plat_a.py",
+      "sha256": "4497fbf69c3abe09ce8a27eb84c8870874643283117dcdd3f74bc7bda7779a19",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_parse_remaining.py",
+      "repository_path": "cemetery_parse_remaining.py",
+      "sha256": "443e03d6d72e9eaf43084a7728c93d39503c5a53d7c04e43ad11c6a5ef4c9d36",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_prepare_link_review.py",
+      "repository_path": "cemetery_prepare_link_review.py",
+      "sha256": "5c5cde421145562a213afefc7fea7930d0283a08cf7e17e54fffd7434f9c1d32",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_reconcile_reviews.py",
+      "repository_path": "cemetery_reconcile_reviews.py",
+      "sha256": "9068bb8d2579cfd44090879425fe240781ed63a4650f1919f3db6ac7b11bf81f",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_recover_plat_a_appendix.py",
+      "repository_path": "cemetery_recover_plat_a_appendix.py",
+      "sha256": "94c2ee60cfeedef8a5f0da00644328df11744bf131f91418789cff9d16033e73",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_repair_remaining_lot_headings.py",
+      "repository_path": "cemetery_repair_remaining_lot_headings.py",
+      "sha256": "f4be3cd9d9bbb00be90a4cce48c1af1549d9cd89c1db75347c671732aa842e64",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_resolve_remaining_exceptions.py",
+      "repository_path": "cemetery_resolve_remaining_exceptions.py",
+      "sha256": "95daf63de65476c96f86cab65778c0ef4d0dc0a7c20993cb57814f522cd30e36",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_review.py",
+      "repository_path": "cemetery_review.py",
+      "sha256": "2288620cf2fb30b177dd77dbb6711b926ff0ff6d59c1e9bd9917caf2196efe21",
+      "role": "TRACK_LEGACY_SOURCE"
+    },
+    {
+      "original_path": "cemetery_review_corrections.py",
+      "repository_path": "cemetery_review_corrections.py",
+      "sha256": "da393f8dc6ae6be00374357afa86aa7ea0b17726cab2b40cbedb977e75be0c1f",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_review_layout.py",
+      "repository_path": "cemetery_review_layout.py",
+      "sha256": "cac96616a117157630b1df768748a45caaac871f090b8833b1f801c57957eb9b",
+      "role": "TRACK_LEGACY_SOURCE"
+    },
+    {
+      "original_path": "cemetery_review_new.py",
+      "repository_path": "cemetery_review_new.py",
+      "sha256": "7e040f01b903d676bca9a22903dcfc47aa4beb403b44679854505d20da971a10",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_review_remaining.py",
+      "repository_path": "cemetery_review_remaining.py",
+      "sha256": "456984911c2e0edb43fff4ab1543c24906262b4f41d46cd5674d29b1082fa0c9",
+      "role": "TRACK_LEGACY_SOURCE"
+    },
+    {
+      "original_path": "cemetery_review_remaining_safe.py",
+      "repository_path": "cemetery_review_remaining_safe.py",
+      "sha256": "a55f6cb19fe35fa93359be1bc4f4662b155ca905d81bb8f7cfa9818c6b386232",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "cemetery_v2.py",
+      "repository_path": "cemetery_v2.py",
+      "sha256": "2ce0e9c1bcaa43494a6cf5954cc7eddb6b57f96cf52e021d72c8d23447d69320",
+      "role": "TRACK_LEGACY_SOURCE"
+    },
+    {
+      "original_path": "cemetery_v3.py",
+      "repository_path": "cemetery_v3.py",
+      "sha256": "d105127d35466eef2f55c22b90211c00a785b8fbe4ad6fbfe4d0a57d5991ef69",
+      "role": "TRACK_LEGACY_SOURCE"
+    },
+    {
+      "original_path": "cemetery_v4.py",
+      "repository_path": "cemetery_v4.py",
+      "sha256": "fbc712d42b869017a1c77937f872922c9c474372e4f40124e964f03e6b902d35",
+      "role": "TRACK_LEGACY_SOURCE"
+    },
+    {
+      "original_path": "plat_a_apply_approved_burials_008.py",
+      "repository_path": "plat_a_apply_approved_burials_008.py",
+      "sha256": "ba862827dcfde9c3d9a48635e00a8d8ed9bfcb69ffd31f8b7bba4f1fbc639fdd",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "Plat_A_Apply_Approved_Corrections_002/cemetery_apply_field_corrections.py",
+      "repository_path": "Plat_A_Apply_Approved_Corrections_002/cemetery_apply_field_corrections.py",
+      "sha256": "9df608103294d6cad0a059fdcf6de114afcb4c3698dba4fe4bd7cbb2292f1dd1",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "plat_a_apply_approved_lch_009.py",
+      "repository_path": "plat_a_apply_approved_lch_009.py",
+      "sha256": "1523217ca2ddbdb4cdbd8ca95901392ce7c35b99010248f01008918dc8a6f7a3",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "plat_a_apply_approved_printed_causes_011.py",
+      "repository_path": "plat_a_apply_approved_printed_causes_011.py",
+      "sha256": "200d3a32ec5857a50644119b1d0299fbc99775a89aeb57ecb54bd24caf85e86e",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "plat_a_apply_approved_rathie_age_010.py",
+      "repository_path": "plat_a_apply_approved_rathie_age_010.py",
+      "sha256": "d872307f887b4f4ccbefd86e73b699705ed30f04948d436d9ebe080ae7696664",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "plat_a_apply_approved_source_corrections_012.py",
+      "repository_path": "plat_a_apply_approved_source_corrections_012.py",
+      "sha256": "e673d02c752d135d9a60c41100606b592a87f3bdd280a5cf3924990f66b22656",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "plat_a_apply_approved_source_corrections_013.py",
+      "repository_path": "plat_a_apply_approved_source_corrections_013.py",
+      "sha256": "0797bc24a63e44e50e0b5053ba6f7fb44722e88208ef4c9cbe5ba356f0793317",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "plat_a_apply_approved_source_corrections_014.py",
+      "repository_path": "plat_a_apply_approved_source_corrections_014.py",
+      "sha256": "357b9a12723aab00fbadde235445ddf70e5e5f0ca264648b3233482debf840c5",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "plat_a_build_gis_links.py",
+      "repository_path": "plat_a_build_gis_links.py",
+      "sha256": "e9099506ffdf2462964037fa06fa9f34bd500c39087dc5ccf2084c8cbf7e4f9f",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "plat_a_gis_join_check.py",
+      "repository_path": "plat_a_gis_join_check.py",
+      "sha256": "8f0b69d3d1b31e4ab74a348828d73f638878372404af540705d34ba028c6909f",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "plat_a_source_correction_merge_012.py",
+      "repository_path": "plat_a_source_correction_merge_012.py",
+      "sha256": "f152b493ac69cc78a677dfbfa2b75dc6af96536e6fdbe9979096ef7ecc842ac3",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "plat_a_source_correction_merge_014.py",
+      "repository_path": "plat_a_source_correction_merge_014.py",
+      "sha256": "7bd3fb5dff28250164be4c3c506764e6379cc61c85948cbe06c1d1eeac5f1bb7",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "reviews/appendix_review_001/cemetery_review_appendix.py",
+      "repository_path": "reviews/appendix_review_001/cemetery_review_appendix.py",
+      "sha256": "31da779f008d8be3a376a8e83cf5bd9581830d0a4066e94fa0b6bbcbaba5e2fe",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "reviews/remaining_division_audit_001/cemetery_consolidate_remaining.py",
+      "repository_path": "reviews/remaining_division_audit_001/cemetery_consolidate_remaining.py",
+      "sha256": "e76c672c2a25c1e289a33c6e13aa4be64812aee9995328fc38359f686cc715eb",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "reviews/remaining_ocr_finish_001/install_ocr_finish.py",
+      "repository_path": "reviews/remaining_ocr_finish_001/install_ocr_finish.py",
+      "sha256": "9e550e50303a2ef8c39896fee9b88251c3cd151f75423b18bcd9c66b64495a3c",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "reviews/remaining_ocr_tk_review_001/cemetery_review_ocr_finish.py",
+      "repository_path": "reviews/remaining_ocr_tk_review_001/cemetery_review_ocr_finish.py",
+      "sha256": "1b8b349aae78442a7a1955844b5a1b75ad1262e5beb7635a15d3beb23fbb6e7f",
+      "role": "TRACK_LEGACY_SOURCE"
+    },
+    {
+      "original_path": "reviews/remaining_ocr_tk_review_001/cemetery_review_ocr_finish_fixed.py",
+      "repository_path": "reviews/remaining_ocr_tk_review_001/cemetery_review_ocr_finish_fixed.py",
+      "sha256": "dca84e598fd7c9415988fb1a402efdf5db898fe3366fdbdaa1cbd0a2a7b371fc",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "reviews/remaining_quality_gis_audit_001/cemetery_audit_remaining.py",
+      "repository_path": "reviews/remaining_quality_gis_audit_001/cemetery_audit_remaining.py",
+      "sha256": "6335b7c3a47346e14e2ad045f6d010b7301d98c5a1ce26bf826f49dbbce8c42c",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "reviews/remaining_quality_gis_audit_002/cemetery_audit_remaining.py",
+      "repository_path": "reviews/remaining_quality_gis_audit_002/cemetery_audit_remaining.py",
+      "sha256": "4f84c4e7cf69ae220ebcd77991cc33e6e395476c38ed9bc3650b2a14ce6a638a",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "reviews/remaining_records_001/cemetery_parse_remaining.py",
+      "repository_path": "reviews/remaining_records_001/cemetery_parse_remaining.py",
+      "sha256": "443e03d6d72e9eaf43084a7728c93d39503c5a53d7c04e43ad11c6a5ef4c9d36",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "reviews/remaining_records_001/cemetery_review_remaining.py",
+      "repository_path": "reviews/remaining_records_001/cemetery_review_remaining.py",
+      "sha256": "456984911c2e0edb43fff4ab1543c24906262b4f41d46cd5674d29b1082fa0c9",
+      "role": "TRACK_SOURCE"
+    },
+    {
+      "original_path": "README.md",
+      "repository_path": "docs/history/README_original_Plat_A.md",
+      "sha256": "f50089c78803e85edb807148ffe337dd764f67786ba73545c3800f5a011337ff",
+      "role": "historical_documentation"
+    },
+    {
+      "original_path": "README.txt",
+      "repository_path": "docs/history/README_record_boundary_v3.txt",
+      "sha256": "2bb2b5533a69654e885f006fcad84bdf58ab7b35121026c348c8c3b6e93bda14",
+      "role": "historical_documentation"
+    }
+  ],
+  "original_project_modified": false,
+  "note": "Exact original source bytes retained. Generated research datasets and run folders remain in the original workspace."
+}

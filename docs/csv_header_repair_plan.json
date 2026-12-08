@@ -1,0 +1,32 @@
+[
+  {
+    "path": "runs/remaining_working_008/working_records.csv",
+    "source_sha256": "e860c9257f7bf2d60c78f8cc6b68aa14db87d65e26739931493f1be7af06224c",
+    "rows": 5638,
+    "duplicate_values_equal_for_all_rows": true,
+    "duplicate_columns": [
+      {
+        "column": "working_entry_type",
+        "removed_index_0_based": 29,
+        "retained_index_0_based": 24
+      }
+    ],
+    "clean_derivative_sha256": "2c5c71a0bb029a0a83325e0699cee24c8703c2b20ef82f99a2c1e555fa49e5d2",
+    "proposed_action": "create_new_clean_export_only; retain_immutable_snapshot_and_manifest_unchanged"
+  },
+  {
+    "path": "runs/remaining_working_008/burial_related_working_records.csv",
+    "source_sha256": "f1556e670e422b972b37bb0043f9b0fbf4a104560d9c6fb28f15d1b422d323ca",
+    "rows": 5595,
+    "duplicate_values_equal_for_all_rows": true,
+    "duplicate_columns": [
+      {
+        "column": "working_entry_type",
+        "removed_index_0_based": 29,
+        "retained_index_0_based": 24
+      }
+    ],
+    "clean_derivative_sha256": "02575e2bc721599d7e68a72f095dce3d1b9b74ee5d13e84275d81cc8eec05947",
+    "proposed_action": "create_new_clean_export_only; retain_immutable_snapshot_and_manifest_unchanged"
+  }
+]

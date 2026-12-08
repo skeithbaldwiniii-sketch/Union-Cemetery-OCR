@@ -1,0 +1,3 @@
+# Initial import preserves exact bytes for checksum-bound inputs and source.
+# Review any future normalization as a deliberate change with new provenance.
+* -text
